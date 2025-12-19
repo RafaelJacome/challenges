@@ -1,0 +1,41 @@
+section {
+    background: #fff;
+    padding: 0;
+    box-shadow: 0 0 5px rgba(#333, 0.1);
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 20px;
+        border-bottom: 1px solid #eee;
+        margin-bottom: 10px;
+    }
+
+    .items {
+        display: flex;
+        flex-wrap: wrap;
+
+        div {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            width: 50%;
+            padding: 10px;
+            width: 50%;
+
+            img {
+                border-radius: 50%;
+                max-width: 30px;
+            }
+
+            p {
+                color: #999;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+
+        
+    }
+}

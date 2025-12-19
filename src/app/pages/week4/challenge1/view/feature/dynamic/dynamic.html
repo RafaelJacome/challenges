@@ -1,0 +1,10 @@
+<section>
+    <header>
+        <h2>dynamic</h2>
+    </header>
+    <div>
+        @for(item of items(); track $index) {
+            <app-dynamic-item [info]="item" />
+        }
+    </div>
+</section>

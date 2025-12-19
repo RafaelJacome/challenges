@@ -1,0 +1,57 @@
+section {
+    background: #fff;
+    padding: 15px 0 0;
+    box-shadow: 0 0 5px rgba(#333, 0.1);
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        padding: 0px 20px;
+        margin-bottom: 20px;
+
+        a {
+            text-decoration: none;
+            color: blue;
+        }
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+
+        @media( max-width: 768px ) {
+        grid-template-columns: 1fr;
+        }
+
+
+        &>div {
+            border: 0.5px solid #eee;
+            padding: 15px;
+        }
+    }
+
+    .name {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        color: #636363;
+        margin-bottom: 10px;
+       
+
+        img {
+            border-radius: 50%;
+            max-width: 40px;
+        }
+    }
+
+    p, small {
+        color: #999;
+        margin-bottom: 10px;
+    }
+
+    .time {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}

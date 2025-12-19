@@ -1,0 +1,16 @@
+<mat-card class="example-card" appearance="outlined">
+    <mat-card-header>
+      <div mat-card-avatar class="example-header-image"></div>
+      <mat-card-title>{{ car()?.brand }}</mat-card-title>
+      <mat-card-subtitle>{{ car()?.model }}</mat-card-subtitle>
+    </mat-card-header>
+    <img mat-card-image src="{{ car()?.carImages }}" alt="Photo of a Shiba Inu">
+    <mat-card-content>
+      <br>
+      <mat-card-title>{{ car()?.year }}</mat-card-title>
+      <mat-card-subtitle>Engine: {{ car()?.engineDescription }}</mat-card-subtitle>
+      <mat-card-subtitle>Weight: {{ car()?.weight }}</mat-card-subtitle>
+      <br>
+      <mat-card-title>Price: {{ car()?.price }}</mat-card-title>
+    </mat-card-content>
+  </mat-card>

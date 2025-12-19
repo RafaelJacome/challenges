@@ -1,0 +1,4 @@
+<h1>Accordion Challenge</h1>
+@for (category of categories(); track $index) {
+    <app-car-list [title]="category" [cars]="carsByCategory().get(category) ?? []" />
+}

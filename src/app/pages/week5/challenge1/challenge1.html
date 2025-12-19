@@ -1,0 +1,70 @@
+<section>
+    <div class="container">
+        <div>
+            Select currency: 
+            <select (change)="changeCurrency($event)">
+                <option value="USD $">USD</option>
+                <option value="AUD $">AUD</option>
+                <option value="MXN $">MXN</option>
+            </select>
+        </div>
+        <h2>Crea tu amburguesa</h2>
+        <div class="is-flex">
+            <div class="info">
+                <div class="is-flex">
+                    <div class="btns">
+                        <a href="javascript:;" class="meat" (click)="addMeat()">
+                            <fa-icon icon="circle-plus"></fa-icon> Add Meat
+                        </a>
+                        <a href="javascript:;" class="salad" (click)="addSalad()">
+                            <fa-icon icon="circle-plus"></fa-icon> Add Salad
+                        </a>
+                        <a href="javascript:;" class="cheese" (click)="addCheese()">
+                            <fa-icon icon="circle-plus"></fa-icon> Add Cheese
+                        </a>
+                    </div>
+                    <div class="details">
+                        <h2>Total: {{ currency() }}{{ total() }}</h2>
+                        <div [innerHTML]="detail()"></div>
+                    </div>
+                </div>
+                <div class="buyit">
+                    <a href="javascript:;" class="btn" (click)="buyAmburguer()"><fa-icon icon="burger"></fa-icon> Buy Now</a>
+                    <br>
+                    <a href="javascript:;" class="btn" (click)="resetAmburguer()">Create new amburguer</a>
+                </div>
+            </div>
+            <div class="amburguer">
+                <app-top></app-top>
+                @for (item of amburguer(); track $index) {
+                    @if( item == 'meet') {
+                        <app-meat [index]="$index" (delete)="removeItem($event)"></app-meat>
+                    } @else if(item == 'salad') {
+                        <app-salad [index]="$index" (delete)="removeItem($event)" ></app-salad>
+                    } @else if(item == 'cheese') {
+                        <app-cheese [index]="$index" (delete)="removeItem($event)"></app-cheese>
+                    }
+                }
+    
+                <app-bottom></app-bottom>
+                <br>
+                <p>Has doble click sobre un ingrediente para eliminarlo</p>
+            </div>
+            <div class="history">
+                <h2>Historial</h2>
+                <ul>
+                    @for (item of history(); track $index) {
+                        <li (click)="getAmburguer($index)"><fa-icon icon='clock-rotate-left'></fa-icon>Order  #{{ $index + 1 }}</li>
+                    }
+                </ul>
+
+                <button (click)="deleteHistory()">Delete history</button>
+            </div>
+        </div>
+        
+
+        
+
+        
+    </div>
+</section>

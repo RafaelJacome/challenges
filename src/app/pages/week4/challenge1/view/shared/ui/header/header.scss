@@ -1,0 +1,10 @@
+.is-flex {
+    padding: 15px 0;
+    display: flex;
+    justify-content: space-between;
+
+    @media( max-width: 768px ) {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}

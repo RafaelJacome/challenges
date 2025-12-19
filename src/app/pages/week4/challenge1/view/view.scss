@@ -1,0 +1,24 @@
+.flex {
+    display: flex;
+    gap: 30px;
+
+    @media( max-width: 768px ) {
+        flex-wrap: wrap;
+    }
+
+    div {
+        &:first-child {
+            width: 70%;
+            @media( max-width: 768px ) {
+                width: 100%;
+            }
+        }
+
+        &:last-child {
+            width: calc(30% - 30px );
+            @media( max-width: 768px ) {
+                width: 100%;
+            }
+        }
+    }
+}

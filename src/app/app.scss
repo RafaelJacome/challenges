@@ -1,0 +1,26 @@
+section {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+
+    @media( max-width: 768px ){
+        flex-direction: column;
+    }
+
+    app-aside {
+        width: 20%;
+        border-right: 1px solid #eee;
+        height: 100vh;
+
+        @media( max-width: 768px ){
+            height: auto;
+            width: 100%;
+        }
+    }
+
+    main {
+        width: 80%;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,10 @@
+<section class="options">
+
+    @for( tab of tabs(); track tab ){
+        <a [routerLink]="tab" routerLinkActive="active">
+            {{ tab }}
+        </a>
+    }
+
+    
+</section>

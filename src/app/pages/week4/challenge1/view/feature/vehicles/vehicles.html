@@ -1,0 +1,12 @@
+<section>
+    <div class="container">
+        <h1>Vehicles detail</h1>
+        <br>
+        @for(vehicle of vehicles; track vehicle.name){
+            <br>
+            <p>Vehicle with name <strong>{{vehicle.name}}</strong> has a speed of <strong>{{vehicle.currenSpeed}} km/h</strong> </p>
+            <br>
+            <hr>          
+        }
+    </div>
+</section>

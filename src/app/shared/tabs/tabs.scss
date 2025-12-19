@@ -1,0 +1,35 @@
+.options {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+
+    a {
+        text-decoration: none;
+        color: rgb(58, 58, 59);
+        font-size: 20px;
+        transition: all 0.3s;
+        padding: 5px;
+        position: relative;
+
+        &:before {
+            content: "";
+            width: 0%;
+            position: absolute;
+            left: 50%;
+            bottom: -5px;
+            border-bottom: 2px solid rgb(58, 58, 59);
+            transition: all 0.4s;
+        }
+
+        &:hover {
+            transform: scale(1.1);
+        }
+
+        &.active {
+            &::before {
+                width: 100%;
+                left: 0%;
+            }
+        }
+    }
+}

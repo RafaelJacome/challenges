@@ -1,0 +1,68 @@
+.stats {
+    display: flex;
+    gap: 10px;
+
+    @media( max-width: 768px ) {
+        flex-wrap: wrap;
+    }
+
+    &>div {
+        display: block;
+        position: relative;
+        padding: 0 20px;
+
+        
+
+        
+
+        p {
+            color: #999;
+            margin: 0 0 10px 0;
+        }
+
+        h3 {
+            font-size: 30px;
+            margin: 0;
+            text-align: center;
+
+
+            span {
+                font-size: 20px;
+                color: #999;
+            }
+        }
+
+        &:first-child {
+            h3 {
+             text-align: right;
+            }
+         }
+
+        &:before {
+            content: "";
+            position: absolute;
+            height: 70%;
+            border-right: 1px solid #d4d2d2;
+            right: 0;
+            top: 15%;
+        }
+
+        @media( max-width: 768px ) {
+            width: 100%;
+
+            h3, p {
+                text-align: center;
+            }
+
+            &:before {
+                content: none;
+            }
+
+            &:first-child {
+                h3 {
+                 text-align: center;
+                }
+             }
+        }
+    }
+}

@@ -1,0 +1,62 @@
+.patty {
+    width: 100%;
+    height: clamp(35px, 9vw, 70px);
+    position: relative;
+  
+    border-radius: 999px;
+    background:
+      /* brillo sutil */
+      radial-gradient(
+        ellipse at 50% 20%,
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0) 55%
+      ),
+      /* degradado principal de la carne */
+      linear-gradient(
+        to bottom,
+        #6a2d1b 0%,
+        #7a3521 35%,
+        #5c2416 70%,
+        #4a1c10 100%
+      );
+  
+    /* Volumen y profundidad */
+    box-shadow:
+      inset 0 8px 10px rgba(255, 255, 255, 0.08),
+      inset 0 -10px 14px rgba(0, 0, 0, 0.35),
+      0 3px 6px rgba(0, 0, 0, 0.35);
+  
+    /* Textura y marcas de parrilla */
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 10% 4%;
+      border-radius: 999px;
+  
+      background:
+        /* marcas de parrilla */
+        repeating-linear-gradient(
+          to right,
+          rgba(0, 0, 0, 0.35) 0,
+          rgba(0, 0, 0, 0.35) 6px,
+          rgba(0, 0, 0, 0) 6px,
+          rgba(0, 0, 0, 0) 18px
+        ),
+        /* textura orgánica */
+        radial-gradient(circle at 20% 40%, rgba(255, 255, 255, 0.05), transparent 35%),
+        radial-gradient(circle at 70% 55%, rgba(0, 0, 0, 0.25), transparent 40%);
+  
+      opacity: 0.6;
+    }
+  
+    /* Borde exterior más oscuro (sellado) */
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 999px;
+      box-shadow: inset 0 0 0 2px rgba(40, 15, 8, 0.55);
+      pointer-events: none;
+    }
+  }
+  

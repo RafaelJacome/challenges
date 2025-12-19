@@ -1,0 +1,123 @@
+section {
+
+    .container {
+
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+            font-size: 20px;
+        }
+
+        button {
+            padding: 10px;
+            border: 2px solid red;
+            color: red;
+            border-radius: 5px;
+            background: transparent;
+            transition: all 0.4s;
+            font-size: 16px;
+
+            &:hover {
+                background: red;
+                color: #fff;
+            }
+        }
+
+        .is-flex {
+            display: flex;
+            justify-content: space-between;
+
+            &>div {
+                width: 50%;
+            }
+
+            @media( max-width: 768px ){
+                flex-direction: column;
+                &>div {
+                    width: 100%;
+                }
+            }
+        }
+
+        .info {
+          
+            .buyit { 
+
+                a {
+                    text-decoration: none;
+                    padding: 20px;
+                    display: block;
+                    border: 2px solid #333;
+                    border-radius: 10px;
+                    text-align: center;
+                    color: #333;
+                    transition: all 0.3s;
+                    font-size: 20px;
+
+                    &:hover {
+                        background: #333;
+                        color: #fff;
+                    }
+                }
+            }
+
+            .btns {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                padding: 20px;
+                gap: 15px;
+    
+                a {
+                    text-decoration: none;
+                    padding: 15px;
+                    border: 1px solid #999;
+                    border-radius: 5px;
+                    transition: all 0.3s;
+                    color: #fff;
+
+                    &.meat {
+                        background: #4a1c10;
+                    }
+
+                    &.salad {
+                        background-color: #2a7f3b;
+                    }
+
+                    &.cheese {
+                        background-color: #f2a91a;
+                    }
+    
+                    &:hover {
+                        transform: scale(1.1);
+                    }
+                }
+            }
+        }
+
+        .amburguer {
+            max-width: 700px;
+            margin: 0 auto;
+            transform: scale(0.75);
+        }
+    }
+}
+
+.history {
+    ul {
+        list-style: none;
+
+        li {
+            padding: 15px 0;
+            cursor: pointer;
+            transition: all 0.3s;
+
+            &:hover {
+                transform: scale(1.1)
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+<section class="category">
+    <h2 (click)="toogleAccordion()" [class.collapse]="!collapse()"> <fa-icon icon='chevron-right'></fa-icon>{{ title() }}</h2>
+    <div class="grid"  [class.collapse]="collapse()">
+        @for (car of cars(); track car.model) {
+            <app-car-item [car]="car" />
+        }
+    </div>
+</section>

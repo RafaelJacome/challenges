@@ -1,0 +1,28 @@
+.salute {
+    display: flex;
+    gap: 20px;
+
+ 
+
+    img {
+        border-radius: 50%;
+    }
+
+    h3 {
+        color: #333;
+        margin-bottom: 15px;
+    }
+
+    p {
+        color: #999;
+    }
+
+    @media( max-width: 768px ) {
+        flex-wrap: wrap;
+        text-align: center;
+
+        img {
+            margin: 0 auto;
+        }
+    }
+}
